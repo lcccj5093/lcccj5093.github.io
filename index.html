@@ -1,0 +1,303 @@
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>现代网页模板</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    colors: {
+                        primary: '#3b82f6',
+                        secondary: '#8b5cf6',
+                        dark: '#1e293b'
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+        body {
+            font-family: 'Poppins', sans-serif;
+            background: linear-gradient(135deg, #f0f9ff 0%, #e0f2fe 100%);
+        }
+        .card-hover {
+            transition: all 0.3s ease;
+        }
+        .card-hover:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 20px 25px -5px rgba(0, 0, 0, 0.1), 0 10px 10px -5px rgba(0, 0, 0, 0.04);
+        }
+        .btn-primary {
+            transition: all 0.3s ease;
+            background: linear-gradient(to right, #3b82f6, #8b5cf6);
+        }
+        .btn-primary:hover {
+            background: linear-gradient(to right, #2563eb, #7c3aed);
+            transform: scale(1.05);
+        }
+        .feature-icon {
+            transition: all 0.3s ease;
+        }
+        .feature-icon:hover {
+            transform: scale(1.1);
+        }
+    </style>
+</head>
+<body class="min-h-screen text-gray-800">
+    <!-- 导航栏 -->
+    <nav class="bg-white shadow-lg sticky top-0 z-50">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="flex justify-between h-16">
+                <div class="flex items-center">
+                    <div class="flex-shrink-0 flex items-center">
+                        <i class="fas fa-cube text-primary text-2xl mr-2"></i>
+                        <span class="font-bold text-xl text-dark">BrandName</span>
+                    </div>
+                    <div class="hidden md:ml-10 md:flex md:space-x-8">
+                        <a href="#" class="border-b-2 border-primary text-gray-900 inline-flex items-center px-1 pt-1 text-sm font-medium">首页</a>
+                        <a href="#" class="border-transparent text-gray-500 hover:border-gray-300 hover:text-gray-700 inline-flex items-center px-1 pt-1 text-sm font-medium">产品</a>
+                        <a href="#" class="border-transparent text-gray-500 hover:border-gray-300 hover:text-gray-700 inline-flex items-center px-1 pt-1 text-sm font-medium">服务</a>
+                        <a href="#" class="border-transparent text-gray-500 hover:border-gray-300 hover:text-gray-700 inline-flex items-center px-1 pt-1 text-sm font-medium">关于我们</a>
+                    </div>
+                </div>
+                <div class="flex items-center">
+                    <button class="md:hidden inline-flex items-center justify-center p-2 rounded-md text-gray-400 hover:text-gray-500 hover:bg-gray-100 focus:outline-none">
+                        <i class="fas fa-bars text-xl"></i>
+                    </button>
+                    <div class="hidden md:ml-4 md:flex md:items-center space-x-4">
+                        <button class="text-gray-600 hover:text-gray-900">
+                            <i class="fas fa-search"></i>
+                        </button>
+                        <button class="text-gray-600 hover:text-gray-900">
+                            <i class="fas fa-user"></i>
+                        </button>
+                        <button class="bg-primary text-white px-4 py-2 rounded-lg font-medium btn-primary">
+                            联系我们
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- 主要内容 -->
+    <main>
+        <!-- 英雄区域 -->
+        <section class="py-20 md:py-32">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center">
+                    <h1 class="text-4xl md:text-6xl font-extrabold text-dark tracking-tight">
+                        构建<span class="text-primary">未来</span>的数字体验
+                    </h1>
+                    <p class="mt-6 max-w-2xl mx-auto text-xl text-gray-600">
+                        我们提供创新的解决方案，帮助您的业务在数字化时代脱颖而出。专业团队，卓越成果。
+                    </p>
+                    <div class="mt-10 flex justify-center gap-4">
+                        <button class="bg-primary text-white px-8 py-3 rounded-lg font-semibold btn-primary shadow-lg">
+                            开始体验
+                        </button>
+                        <button class="bg-white text-primary border-2 border-primary px-8 py-3 rounded-lg font-semibold hover:bg-primary hover:text-white transition duration-300">
+                            了解更多
+                        </button>
+                    </div>
+                </div>
+                <div class="mt-16 flex justify-center">
+                    <div class="relative w-full max-w-4xl">
+                        <div class="bg-gradient-to-r from-primary to-secondary rounded-2xl shadow-2xl p-1">
+                            <div class="bg-white rounded-xl overflow-hidden">
+                                <img src="https://picsum.photos/1200/600?random=1" alt="展示现代科技产品的概念图" class="w-full h-auto">
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 特色功能 -->
+        <section class="py-20 bg-white">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="text-center">
+                    <h2 class="text-3xl md:text-4xl font-bold text-dark">我们的<span class="text-primary">核心优势</span></h2>
+                    <p class="mt-4 max-w-2xl mx-auto text-xl text-gray-600">
+                        为什么选择我们？看看我们的独特价值主张
+                    </p>
+                </div>
+                <div class="mt-16 grid grid-cols-1 md:grid-cols-3 gap-10">
+                    <div class="bg-gradient-to-br from-blue-50 to-indigo-50 rounded-2xl p-8 card-hover">
+                        <div class="feature-icon w-16 h-16 rounded-full bg-primary flex items-center justify-center text-white text-2xl mb-6">
+                            <i class="fas fa-rocket"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-dark mb-4">极致性能</h3>
+                        <p class="text-gray-600">
+                            采用最新的技术架构，确保您的应用运行流畅，响应迅速，为用户提供卓越体验。
+                        </p>
+                    </div>
+                    <div class="bg-gradient-to-br from-purple-50 to-pink-50 rounded-2xl p-8 card-hover">
+                        <div class="feature-icon w-16 h-16 rounded-full bg-secondary flex items-center justify-center text-white text-2xl mb-6">
+                            <i class="fas fa-lock"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-dark mb-4">安全保障</h3>
+                        <p class="text-gray-600">
+                            多层次安全防护体系，保护您的数据和隐私，让您安心专注于业务发展。
+                        </p>
+                    </div>
+                    <div class="bg-gradient-to-br from-green-50 to-teal-50 rounded-2xl p-8 card-hover">
+                        <div class="feature-icon w-16 h-16 rounded-full bg-green-500 flex items-center justify-center text-white text-2xl mb-6">
+                            <i class="fas fa-sync-alt"></i>
+                        </div>
+                        <h3 class="text-2xl font-bold text-dark mb-4">持续更新</h3>
+                        <p class="text-gray-600">
+                            定期功能升级和技术迭代，始终保持行业领先地位，适应不断变化的需求。
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 数据统计 -->
+        <section class="py-20">
+            <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+                <div class="bg-gradient-to-r from-primary to-secondary rounded-3xl p-10 text-white">
+                    <div class="grid grid-cols-2 md:grid-cols-4 gap-8 text-center">
+                        <div>
+                            <div class="text-4xl md:text-5xl font-bold mb-2">99.9%</div>
+                            <div class="text-lg opacity-90">系统可用性</div>
+                        </div>
+                        <div>
+                            <div class="text-4xl md:text-5xl font-bold mb-2">500+</div>
+                            <div class="text-lg opacity-90">满意客户</div>
+                        </div>
+                        <div>
+                            <div class="text-4xl md:text-5xl font-bold mb-2">10x</div>
+                            <div class="text-lg opacity-90">性能提升</div>
+                        </div>
+                        <div>
+                            <div class="text-4xl md:text-5xl font-bold mb-2">24/7</div>
+                            <div class="text-lg opacity-90">技术支持</div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- 行动号召 -->
+        <section class="py-20">
+            <div class="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
+                <h2 class="text-3xl md:text-4xl font-bold text-dark mb-6">准备好开始了吗？</h2>
+                <p class="text-xl text-gray-600 mb-10 max-w-2xl mx-auto">
+                    加入数千家满意客户的行列，立即开启您的数字化转型之旅
+                </p>
+                <div class="flex flex-col sm:flex-row justify-center gap-4">
+                    <button class="bg-primary text-white px-8 py-4 rounded-lg font-semibold btn-primary text-lg">
+                        免费试用 <i class="fas fa-arrow-right ml-2"></i>
+                    </button>
+                    <button class="border-2 border-primary text-primary px-8 py-4 rounded-lg font-semibold hover:bg-primary hover:text-white transition duration-300 text-lg">
+                        预约演示
+                    </button>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- 页脚 -->
+    <footer class="bg-dark text-white pt-16 pb-8">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-8">
+                <div>
+                    <div class="flex items-center mb-6">
+                        <i class="fas fa-cube text-primary text-2xl mr-2"></i>
+                        <span class="font-bold text-xl">BrandName</span>
+                    </div>
+                    <p class="text-gray-400 mb-6">
+                        创新的数字解决方案提供商，致力于帮助企业实现数字化转型。
+                    </p>
+                    <div class="flex space-x-4">
+                        <a href="#" class="text-gray-400 hover:text-white">
+                            <i class="fab fa-facebook-f"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white">
+                            <i class="fab fa-twitter"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white">
+                            <i class="fab fa-instagram"></i>
+                        </a>
+                        <a href="#" class="text-gray-400 hover:text-white">
+                            <i class="fab fa-linkedin-in"></i>
+                        </a>
+                    </div>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-6">产品</h3>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-gray-400 hover:text-white">功能特性</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">定价方案</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">API文档</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">路线图</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-6">资源</h3>
+                    <ul class="space-y-3">
+                        <li><a href="#" class="text-gray-400 hover:text-white">博客</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">帮助中心</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">社区</a></li>
+                        <li><a href="#" class="text-gray-400 hover:text-white">活动</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="text-lg font-semibold mb-6">联系我们</h3>
+                    <ul class="space-y-3 text-gray-400">
+                        <li class="flex items-start">
+                            <i class="fas fa-map-marker-alt mt-1 mr-3"></i>
+                            <span>北京市朝阳区某某大厦101室</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-phone-alt mr-3"></i>
+                            <span>400-123-4567</span>
+                        </li>
+                        <li class="flex items-center">
+                            <i class="fas fa-envelope mr-3"></i>
+                            <span>info@example.com</span>
+                        </li>
+                    </ul>
+                </div>
+            </div>
+            <div class="border-t border-gray-800 mt-12 pt-8 text-center text-gray-400">
+                <p>&copy; 2023 BrandName. 保留所有权利。</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        // 简单的交互效果
+        document.addEventListener('DOMContentLoaded', function() {
+            // 按钮点击效果
+            const buttons = document.querySelectorAll('button');
+            buttons.forEach(button => {
+                button.addEventListener('click', function() {
+                    this.classList.add('animate-pulse');
+                    setTimeout(() => {
+                        this.classList.remove('animate-pulse');
+                    }, 300);
+                });
+            });
+            
+            // 平滑滚动
+            document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+                anchor.addEventListener('click', function (e) {
+                    e.preventDefault();
+                    document.querySelector(this.getAttribute('href')).scrollIntoView({
+                        behavior: 'smooth'
+                    });
+                });
+            });
+        });
+    </script>
+</body>
+</html>
